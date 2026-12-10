@@ -1,0 +1,6 @@
+{
+  "name": "Godavari Traffic Twin",
+  "description": "AI-Powered Traffic Diversion Simulation and Planning System for Rajamahendravaram, Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

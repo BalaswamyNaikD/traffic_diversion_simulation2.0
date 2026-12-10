@@ -1,0 +1,93 @@
+{
+  "cameras": {
+    "cam_2": {
+      "status": "ready",
+      "processed_frames": 15,
+      "processing_progress_pct": 100.0,
+      "last_processed_utc": "2026-12-10T21:57:30.003293+00:00",
+      "last_processed_epoch": 1796939850.0032933,
+      "last_processing_summary": {
+        "processed_frames": 15,
+        "total_frames_read": 360,
+        "native_fps": 25.0,
+        "inference_fps": 1.0,
+        "video_duration_processed_sec": 14.0,
+        "unique_tracks_seen": 29,
+        "unique_crossings": 4,
+        "avg_detections_per_frame": 18.8,
+        "max_detections_in_frame": 24,
+        "annotated_frame_saved": true,
+        "counted_track_ids": [
+          4,
+          7,
+          11,
+          64
+        ],
+        "class_counts": {
+          "bicycle": 0,
+          "car": 2,
+          "motorcycle": 0,
+          "bus": 2,
+          "truck": 0
+        }
+      },
+      "annotated_snapshot_path": "/app/applet/backend/data/cctv_uploads/cam_2_annotated.jpg",
+      "counting_line_auto_aligned": true,
+      "latest_snapshot": {
+        "camera_id": "cam_2",
+        "updated_at_utc": "2026-12-10T21:57:30.003293+00:00",
+        "updated_epoch": 1796939850.0032933,
+        "window_sec": 60,
+        "window_end_timeline_sec": 14.0,
+        "unique_crossings_window": 4,
+        "cumulative_unique_crossings": 4,
+        "vehicle_classification_window": {
+          "car": 2,
+          "motorcycle": 0,
+          "bus": 2,
+          "truck": 0,
+          "bicycle": 0
+        },
+        "vehicle_classification_cumulative": {
+          "car": 2,
+          "motorcycle": 0,
+          "bus": 2,
+          "truck": 0,
+          "bicycle": 0
+        },
+        "vehicles_per_min": 4.0,
+        "estimated_hourly_flow": 240.0,
+        "estimated_hourly_flow_note": "Estimated hourly rate (unique crossings in latest 60-second window \u00d7 60; not an actual 1-hour vehicle count).",
+        "road_capacity_veh_hr": 1250.0,
+        "vc_ratio": 0.192,
+        "road_occupancy_pct": null,
+        "speed_kmh": null,
+        "speed_ratio_to_free_flow": null,
+        "queue_length_m": null,
+        "congestion_level": "Free",
+        "raw_congestion_level": "Free",
+        "congestion_switched": false,
+        "pending_congestion_level": null,
+        "pending_consecutive_updates": 0,
+        "available_metrics_count": 1,
+        "classification_rule": "single_available_metric",
+        "metric_levels": {
+          "vc_ratio": "Free"
+        },
+        "threshold_note": "Initial prototype calibration thresholds, not official universal standards.",
+        "analytics_updates_count": 3
+      },
+      "historical_summaries": [
+        {
+          "bucket_start_utc": "2026-12-10T21:57:26.343298+00:00",
+          "bucket_end_utc": "2026-12-10T21:57:30.003293+00:00",
+          "sample_count": 3,
+          "avg_estimated_hourly_flow": 140.0,
+          "peak_estimated_hourly_flow": 240.0,
+          "avg_vc_ratio": 0.112,
+          "latest_congestion_level": "Free"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "description": "Maps three independent CCTV sources to actual NetworkX directed links in backend/data/corridor_simulation_graph.json. Coordinates are derived strictly from the mapped graph link geometry at runtime.",
+  "timing_config": {
+    "video_reading_mode": "continuous",
+    "yolo_inference_fps": 1.0,
+    "analytics_interval_sec": 10,
+    "congestion_window_sec": 60,
+    "dashboard_refresh_sec": 10,
+    "main_simulation_interval_sec": 60,
+    "ga_optimization_min_interval_sec": 60,
+    "ga_optimization_max_interval_sec": 300,
+    "historical_summary_interval_sec": 900,
+    "stale_threshold_sec": 180
+  },
+  "cameras": [
+    {
+      "camera_id": "cam_1",
+      "camera_name": "Camera 1 \u2014 Gammon Bridge (NH-16)",
+      "route_name": "Gammon Bridge (NH-16 Godavari Crossing)",
+      "link_id": "L_GAMMON_BR_FWD",
+      "traffic_direction": "eastbound_or_forward",
+      "source_type": "mp4",
+      "source_uri": null,
+      "counting_line": {
+        "x1": 0.065,
+        "y1": 0.79,
+        "x2": 0.95,
+        "y2": 0.79,
+        "direction": "any"
+      },
+      "roi_polygon": null,
+      "geometry_calibration": {
+        "calibrated": false,
+        "meters_per_pixel": null,
+        "calibrated_free_flow_speed_kmh": null,
+        "queue_zone_length_m": null
+      }
+    },
+    {
+      "camera_id": "cam_2",
+      "camera_name": "Camera 2 \u2014 Road-cum-Rail Bridge",
+      "route_name": "Godavari Road-cum-Rail Bridge",
+      "link_id": "L_RCR_BR_FWD",
+      "traffic_direction": "eastbound_or_forward",
+      "source_type": "mp4",
+      "source_uri": null,
+      "counting_line": {
+        "x1": 0.065,
+        "y1": 0.79,
+        "x2": 0.95,
+        "y2": 0.79,
+        "direction": "any"
+      },
+      "roi_polygon": null,
+      "geometry_calibration": {
+        "calibrated": false,
+        "meters_per_pixel": null,
+        "calibrated_free_flow_speed_kmh": null,
+        "queue_zone_length_m": null
+      }
+    },
+    {
+      "camera_id": "cam_3",
+      "camera_name": "Camera 3 \u2014 Dowleswaram Barrage",
+      "route_name": "Dowleswaram (Cotton) Barrage Bridge",
+      "link_id": "L_DOW_BR_FWD",
+      "traffic_direction": "eastbound_or_forward",
+      "source_type": "mp4",
+      "source_uri": null,
+      "counting_line": {
+        "x1": 0.15,
+        "y1": 0.6,
+        "x2": 0.85,
+        "y2": 0.6,
+        "direction": "any"
+      },
+      "roi_polygon": null,
+      "geometry_calibration": {
+        "calibrated": false,
+        "meters_per_pixel": null,
+        "calibrated_free_flow_speed_kmh": null,
+        "queue_zone_length_m": null
+      }
+    }
+  ]
+}
