@@ -14,7 +14,7 @@ WORKDIR /app
 
 # Install Node dependencies and build Vite frontend
 COPY package.json package-lock.json* ./
-RUN npm install --legacy-peer-deps
+RUN npm install --legacy-peer-deps && npm install --no-save --legacy-peer-deps react-is
 
 COPY . .
 ARG VITE_GOOGLE_MAPS_API_KEY=""
