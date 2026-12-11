@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: traffic-diversion-simulation
+    runtime: docker
+    plan: standard
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: VITE_GOOGLE_MAPS_API_KEY
+        sync: false
